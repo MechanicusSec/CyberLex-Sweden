@@ -12,11 +12,11 @@ This report does not automatically update CyberLex source summaries and does not
 
 ## Watch Summary
 
-- Generated at: `2026-12-15 04:29:59`
+- Generated at: `2026-12-21 17:35:06`
 - Total official source URLs checked: `53`
 - First snapshots created: `0`
-- Unchanged sources: `19`
-- Changed sources: `32`
+- Unchanged sources: `21`
+- Changed sources: `30`
 - Failed checks: `2`
 
 ---
@@ -31,10 +31,10 @@ This report does not automatically update CyberLex source summaries and does not
 - Official source URL: `https://www.imy.se/en/organisations/forms-and-e-services/notification-of-a-personal-data-breach/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `7266`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `324dacd44a7325de...`
-- Current hash: `e577800d7467e77b...`
+- Content length: `7015`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `e577800d7467e77b...`
+- Current hash: `a3ac7df3b0c5abe2...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -44,10 +44,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `363340`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `56d126c433bfcc0e...`
-- Current hash: `b2aff915808b1161...`
+- Content length: `363214`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `b2aff915808b1161...`
+- Current hash: `56d126c433bfcc0e...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -56,11 +56,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/eu_attacks_against_information_systems.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/dir/2013/40/oj/eng`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `42122`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `38dc695eacd1c0b7...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `38dc695eacd1c0b7...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -69,11 +69,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/eu_attacks_against_information_systems.md`
 - Official source URL: `https://eur-lex.europa.eu/EN/legal-content/summary/attacks-against-information-systems.html`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `9451`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `91fe99208d2622ab...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `91fe99208d2622ab...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -82,11 +82,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/eu_cyber_resilience_act.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `355324`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `136d1e969ade634e...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `136d1e969ade634e...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -95,24 +95,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/eu_cyber_resilience_act.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/reg/2024/2847/oj?locale=sv`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `350127`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `156490f88b4e86d2...`
-
-Recommended action: Review the official source manually and update the local Markdown summary if needed.
-
-### eu_cyber_resilience_act.md
-
-- Local file: `data/eu_cyber_resilience_act.md`
-- Official source URL: `https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation`
-- Status: `Changed`
-- HTTP status: `200`
-- Content length: `4374`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `b85eac58b8b6e53f...`
-- Current hash: `96f0b27150c84e9a...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `156490f88b4e86d2...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -121,11 +108,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/eu_dora_digital_operational_resilience.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `310761`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `bbbae4887635f0e4...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `bbbae4887635f0e4...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -134,11 +121,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/eu_dora_digital_operational_resilience.md`
 - Official source URL: `https://eur-lex.europa.eu/EN/legal-content/summary/digital-operational-resilience-for-the-financial-sector.html`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `16796`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `3298084f2d02c967...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `3298084f2d02c967...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -149,9 +136,9 @@ Recommended action: Review the official source manually and update the local Mar
 - Status: `Changed`
 - HTTP status: `200`
 - Content length: `7572`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `8f1502d83785e536...`
-- Current hash: `26920be156e0b2cb...`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `26920be156e0b2cb...`
+- Current hash: `c7d4b36920c95caf...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -160,11 +147,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/gdpr_core_principles.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `358082`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `44ef036fa848fe60...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `44ef036fa848fe60...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -174,10 +161,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `5895`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `ce755bc25e570feb...`
-- Current hash: `4ad3902194f35796...`
+- Content length: `5641`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `4ad3902194f35796...`
+- Current hash: `630e5d0c111adaa4...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -187,10 +174,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/organisations/data-protection/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `7117`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `89580f4fdc0db3ff...`
-- Current hash: `1d5e8df2c7080e8f...`
+- Content length: `6890`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `1d5e8df2c7080e8f...`
+- Current hash: `b3b553bad0e25077...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -200,10 +187,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `30712`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `8f0fa7408ddd54b2...`
-- Current hash: `1f7573e57f0a935c...`
+- Content length: `30802`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `1f7573e57f0a935c...`
+- Current hash: `514eee3215687ecb...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -213,38 +200,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/detta-hander-da-en-verksamhet-anmalt-en-personuppgiftsincident/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `25767`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `4cbfaed9749e0911...`
-- Current hash: `c2b2f2b25832207a...`
-
-Recommended action: Review the official source manually and update the local Markdown summary if needed.
-
-### gdpr_imy_edpb_security_guidance.md
-
-- Local file: `data/gdpr_imy_edpb_security_guidance.md`
-- Official source URL: `https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-012021-examples-regarding-personal-data-breach_en`
-- Final URL after redirects: `https://www.edpb.europa.eu/documents/guideline/guidelines-012021-on-examples-regarding-personal-data-breach-notification_en`
-- Status: `Changed`
-- HTTP status: `200`
-- Content length: `3460`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `4b8cacba031a23cc...`
-- Current hash: `6e83f9da00d01a73...`
-
-Recommended action: Review the official source manually and update the local Markdown summary if needed.
-
-### gdpr_imy_edpb_security_guidance.md
-
-- Local file: `data/gdpr_imy_edpb_security_guidance.md`
-- Official source URL: `https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-42019-article-25-data-protection-design-and_en`
-- Final URL after redirects: `https://www.edpb.europa.eu/documents/guidelines/guidelines-42019-on-article-25-data-protection-by-design-and-by-default_en`
-- Status: `Changed`
-- HTTP status: `200`
-- Content length: `3915`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `8e7cbdd447d16144...`
-- Current hash: `9a530ac5e1fc5ae1...`
+- Content length: `25857`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `c2b2f2b25832207a...`
+- Current hash: `092b8522dd2a2b25...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -254,10 +213,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/organisations/forms-and-e-services/notification-of-a-personal-data-breach/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `7266`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `324dacd44a7325de...`
-- Current hash: `e577800d7467e77b...`
+- Content length: `7015`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `e577800d7467e77b...`
+- Current hash: `a3ac7df3b0c5abe2...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -267,10 +226,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/frequently-asked-questions/do-we-have-to-report-all-personal-data-breaches-to-imy/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `4634`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `0a9e959955fa8147...`
-- Current hash: `e2a5a64a4ca2f36e...`
+- Content length: `4383`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `e2a5a64a4ca2f36e...`
+- Current hash: `74f8fea9fb093eaf...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -280,10 +239,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `30712`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `8f0fa7408ddd54b2...`
-- Current hash: `1f7573e57f0a935c...`
+- Content length: `30802`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `1f7573e57f0a935c...`
+- Current hash: `514eee3215687ecb...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -292,11 +251,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/gdpr_personal_data_breach.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `358082`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `44ef036fa848fe60...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `44ef036fa848fe60...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -306,10 +265,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/informationssakerhet/sakerhetsatgarder/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `29666`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `626b77ed479952e0...`
-- Current hash: `4dc5aff5ad0c34cf...`
+- Content length: `29756`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `4dc5aff5ad0c34cf...`
+- Current hash: `c438c63666aa4168...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -319,10 +278,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/vanliga-fragor-och-svar/vilka-sakerhetsatgarder-maste-vi-som-foretag-vidta/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `17041`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `30f1f53d49b8f231...`
-- Current hash: `05d592602445fc18...`
+- Content length: `17015`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `05d592602445fc18...`
+- Current hash: `90d27dff095a21e7...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -332,10 +291,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/grundlaggande-principer/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `32414`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `91a028707fea72f1...`
-- Current hash: `c083fc15f082a976...`
+- Content length: `32504`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `c083fc15f082a976...`
+- Current hash: `f06b6c2f00aa50c4...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -345,10 +304,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `30712`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `8f0fa7408ddd54b2...`
-- Current hash: `1f7573e57f0a935c...`
+- Content length: `30802`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `1f7573e57f0a935c...`
+- Current hash: `514eee3215687ecb...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -358,10 +317,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `5895`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `ce755bc25e570feb...`
-- Current hash: `4ad3902194f35796...`
+- Content length: `5641`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `4ad3902194f35796...`
+- Current hash: `630e5d0c111adaa4...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -371,10 +330,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/about-us/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `5602`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `2a790fd4d022ec76...`
-- Current hash: `0f7a2eda3c4ddc31...`
+- Content length: `5351`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `0f7a2eda3c4ddc31...`
+- Current hash: `a6466990ce690731...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -384,10 +343,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/about-us/swedish-authority-for-privacy-protections-assignment/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `9387`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `4d4d66b8c0f02d22...`
-- Current hash: `5407ea8335dc401f...`
+- Content length: `9136`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `5407ea8335dc401f...`
+- Current hash: `ba5ba8f3689cc9f7...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -397,10 +356,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.imy.se/en/organisations/data-protection/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `7117`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `89580f4fdc0db3ff...`
-- Current hash: `1d5e8df2c7080e8f...`
+- Content length: `6890`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `1d5e8df2c7080e8f...`
+- Current hash: `b3b553bad0e25077...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -410,10 +369,10 @@ Recommended action: Review the official source manually and update the local Mar
 - Official source URL: `https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/cybersakerhetslag-20251506_sfs-2025-1506/`
 - Status: `Changed`
 - HTTP status: `200`
-- Content length: `32127`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `648bb277b8f1a9f5...`
-- Current hash: `c22e2917ce97ca34...`
+- Content length: `32001`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `c22e2917ce97ca34...`
+- Current hash: `648bb277b8f1a9f5...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -422,11 +381,25 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/nis2_cybersecurity_law.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng`
 - Status: `Changed`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `03c4ffcdd99320fe...`
+- Current hash: `e3b0c44298fc1c14...`
+
+Recommended action: Review the official source manually and update the local Markdown summary if needed.
+
+### nis2_sector_scope_guidance.md
+
+- Local file: `data/nis2_sector_scope_guidance.md`
+- Official source URL: `https://www.mcf.se/sv/amnesomraden/informationssakerhet-och-cybersakerhet/krav-och-regler-inom-informationssakerhet-och-cybersakerhet/nis-direktivet/cybersakerhetslagen-nis2/att-anmala-en-verksamhet/`
+- Final URL after redirects: `https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/att-anmala-en-verksamhet/`
+- Status: `Changed`
 - HTTP status: `200`
-- Content length: `282891`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `03c4ffcdd99320fe...`
+- Content length: `11564`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `f1a9c6f75a005c5a...`
+- Current hash: `483097d3eb18b221...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -435,11 +408,11 @@ Recommended action: Review the official source manually and update the local Mar
 - Local file: `data/nis2_sector_scope_guidance.md`
 - Official source URL: `https://eur-lex.europa.eu/eli/dir/2022/2555/oj`
 - Status: `Changed`
-- HTTP status: `200`
-- Content length: `282891`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `e3b0c44298fc1c14...`
-- Current hash: `03c4ffcdd99320fe...`
+- HTTP status: `202`
+- Content length: `0`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `03c4ffcdd99320fe...`
+- Current hash: `e3b0c44298fc1c14...`
 
 Recommended action: Review the official source manually and update the local Markdown summary if needed.
 
@@ -452,7 +425,7 @@ Recommended action: Review the official source manually and update the local Mar
 - Status: `Failed`
 - HTTP status: `403`
 - Content length: `0`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Error: `HTTP error 403`
 
 Recommended action: Check whether the URL is still correct, temporarily unavailable, blocked, redirected, or moved.
@@ -464,7 +437,7 @@ Recommended action: Check whether the URL is still correct, temporarily unavaila
 - Status: `Failed`
 - HTTP status: `403`
 - Content length: `0`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Error: `HTTP error 403`
 
 Recommended action: Check whether the URL is still correct, temporarily unavailable, blocked, redirected, or moved.
@@ -486,7 +459,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `4786`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `24916233f1c83119...`
 - Current hash: `24916233f1c83119...`
 
@@ -499,7 +472,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `7413`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `e217ff3072924b0b...`
 - Current hash: `e217ff3072924b0b...`
 
@@ -511,7 +484,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `9834`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `a4f679d9701fcdc3...`
 - Current hash: `a4f679d9701fcdc3...`
 
@@ -524,7 +497,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `11744`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `cebb36903590c7e5...`
 - Current hash: `cebb36903590c7e5...`
 
@@ -537,7 +510,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `20420`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `6e9637aba0480bf0...`
 - Current hash: `6e9637aba0480bf0...`
 
@@ -549,7 +522,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `102489`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `f9a19f89d6ba25b4...`
 - Current hash: `f9a19f89d6ba25b4...`
 
@@ -561,7 +534,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `253651`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `60a36112e2e3e4f1...`
 - Current hash: `60a36112e2e3e4f1...`
 
@@ -573,9 +546,21 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `5145`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `a714208a5b491b08...`
 - Current hash: `a714208a5b491b08...`
+
+
+### eu_cyber_resilience_act.md
+
+- Local file: `data/eu_cyber_resilience_act.md`
+- Official source URL: `https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation`
+- Status: `Unchanged`
+- HTTP status: `200`
+- Content length: `4374`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `96f0b27150c84e9a...`
+- Current hash: `96f0b27150c84e9a...`
 
 
 ### eu_dora_digital_operational_resilience.md
@@ -585,7 +570,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `7369`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `9393333610867e62...`
 - Current hash: `9393333610867e62...`
 
@@ -597,9 +582,35 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `8297`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `1a7bb2cdfa1810c6...`
 - Current hash: `1a7bb2cdfa1810c6...`
+
+
+### gdpr_imy_edpb_security_guidance.md
+
+- Local file: `data/gdpr_imy_edpb_security_guidance.md`
+- Official source URL: `https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-012021-examples-regarding-personal-data-breach_en`
+- Final URL after redirects: `https://www.edpb.europa.eu/documents/guideline/guidelines-012021-on-examples-regarding-personal-data-breach-notification_en`
+- Status: `Unchanged`
+- HTTP status: `200`
+- Content length: `3460`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `6e83f9da00d01a73...`
+- Current hash: `6e83f9da00d01a73...`
+
+
+### gdpr_imy_edpb_security_guidance.md
+
+- Local file: `data/gdpr_imy_edpb_security_guidance.md`
+- Official source URL: `https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-42019-article-25-data-protection-design-and_en`
+- Final URL after redirects: `https://www.edpb.europa.eu/documents/guidelines/guidelines-42019-on-article-25-data-protection-by-design-and-by-default_en`
+- Status: `Unchanged`
+- HTTP status: `200`
+- Content length: `3915`
+- Checked at: `2026-12-21 17:34:26`
+- Previous hash: `9a530ac5e1fc5ae1...`
+- Current hash: `9a530ac5e1fc5ae1...`
 
 
 ### nis2_cybersecurity_law.md
@@ -610,7 +621,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `7213`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `5803eb2afb6ca804...`
 - Current hash: `5803eb2afb6ca804...`
 
@@ -623,7 +634,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `11372`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `f073bfc99129a49a...`
 - Current hash: `f073bfc99129a49a...`
 
@@ -636,7 +647,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `11744`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `cebb36903590c7e5...`
 - Current hash: `cebb36903590c7e5...`
 
@@ -649,7 +660,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `11372`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `f073bfc99129a49a...`
 - Current hash: `f073bfc99129a49a...`
 
@@ -662,7 +673,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `9259`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `67fab208a3e15d75...`
 - Current hash: `67fab208a3e15d75...`
 
@@ -675,7 +686,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `37058`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `33425da5aaf33fca...`
 - Current hash: `33425da5aaf33fca...`
 
@@ -688,7 +699,7 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `11372`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `f073bfc99129a49a...`
 - Current hash: `f073bfc99129a49a...`
 
@@ -701,22 +712,9 @@ No first snapshots were created in this run.
 - Status: `Unchanged`
 - HTTP status: `200`
 - Content length: `17780`
-- Checked at: `2026-12-15 04:29:11`
+- Checked at: `2026-12-21 17:34:26`
 - Previous hash: `886f3a75a0dee4e6...`
 - Current hash: `886f3a75a0dee4e6...`
-
-
-### nis2_sector_scope_guidance.md
-
-- Local file: `data/nis2_sector_scope_guidance.md`
-- Official source URL: `https://www.mcf.se/sv/amnesomraden/informationssakerhet-och-cybersakerhet/krav-och-regler-inom-informationssakerhet-och-cybersakerhet/nis-direktivet/cybersakerhetslagen-nis2/att-anmala-en-verksamhet/`
-- Final URL after redirects: `https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/att-anmala-en-verksamhet/`
-- Status: `Unchanged`
-- HTTP status: `200`
-- Content length: `11150`
-- Checked at: `2026-12-15 04:29:11`
-- Previous hash: `f1a9c6f75a005c5a...`
-- Current hash: `f1a9c6f75a005c5a...`
 
 
 ---
