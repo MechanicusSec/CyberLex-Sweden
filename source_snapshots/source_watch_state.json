@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21 17:34:26",
+  "generated_at": "2026-12-28 18:32:38",
   "description": "CyberLex Sweden source watch state. This stores URL hashes for detecting possible official source changes. It does not store full webpage contents.",
   "sources": {
     "https://www.cert.se/en/": {
@@ -10,7 +10,7 @@
       "final_url": "https://www.cert.se/en/",
       "content_hash": "24916233f1c83119bae36b2234dd8d5118360bdc7ca75ef1a94eda5a4d75c611",
       "content_length": 4786,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -21,7 +21,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/hantera-och-rapportera-it-incidenter-och-cyberangrepp/hantera-pagaende-it-incident/",
       "content_hash": "e217ff3072924b0b4685daddeb02d45f80518af7452322efdd50bae9284b203b",
       "content_length": 7413,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -32,7 +32,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/hantera-och-rapportera-it-incidenter-och-cyberangrepp/rapportera-cyberincident/rapportera-it-incident--frivillig/",
       "content_hash": "a4f679d9701fcdc39f425b46c6b9a6363eb20e5ff5db6da66eac8d93837908b9",
       "content_length": 9834,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -43,7 +43,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/incidentrapportering-enligt-cybersakerhetslagen/",
       "content_hash": "cebb36903590c7e59004a73df4570570b1261b785427bc45dfdd8e3e82c4b21e",
       "content_length": 11744,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -54,8 +54,8 @@
       "final_url": "https://www.imy.se/en/organisations/forms-and-e-services/notification-of-a-personal-data-breach/",
       "content_hash": "a3ac7df3b0c5abe208a5efa1c0adc98712781dfb4baa385d9538e61cce6caaa6",
       "content_length": 7015,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://www.edpb.europa.eu/notify-data-breach_en": {
@@ -65,7 +65,7 @@
       "final_url": "https://www.edpb.europa.eu/contact/notify-a-data-breach_en",
       "content_hash": "6e9637aba0480bf06a89225c3e2d940477511107534aa609acd76df0d490b80a",
       "content_length": 20420,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -79,7 +79,7 @@
       "last_successful_check": "2026-07-10 13:24:15",
       "last_status": "Unchanged",
       "http_status": 200,
-      "last_failed_check": "2026-12-21 17:34:26",
+      "last_failed_check": "2026-12-28 18:32:38",
       "last_error": "HTTP error 403"
     },
     "https://www.cisa.gov/stopransomware/ive-been-hit-ransomware": {
@@ -92,7 +92,7 @@
       "last_successful_check": "2026-07-10 13:24:15",
       "last_status": "Unchanged",
       "http_status": 200,
-      "last_failed_check": "2026-12-21 17:34:26",
+      "last_failed_check": "2026-12-28 18:32:38",
       "last_error": "HTTP error 403"
     },
     "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/": {
@@ -100,9 +100,9 @@
       "source_path": "data/cybercrime_dataintrang.md",
       "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/",
       "final_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/",
-      "content_hash": "56d126c433bfcc0e5c50041287e69677946f8d2961482f556ff2b0842b2c2ad8",
-      "content_length": 363214,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "content_hash": "1ac568c4e3cad19d16ce39c5de35efc777468751192dfa630bcf25c4f9fb25c2",
+      "content_length": 363442,
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Changed",
       "http_status": 200
     },
@@ -113,7 +113,7 @@
       "final_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/proposition/skarpt-straff-for-dataintrang_h10392/html/",
       "content_hash": "f9a19f89d6ba25b4713fa6f8ff553f6c140df377ab0714de1e0b108684663cb3",
       "content_length": 102489,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -124,7 +124,7 @@
       "final_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/straffrattsliga-fragor_ha01juu11/html/",
       "content_hash": "60a36112e2e3e4f169f51f00594d0778fc736384a6495abce8371d03b009edf4",
       "content_length": 253651,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -135,8 +135,8 @@
       "final_url": "https://eur-lex.europa.eu/eli/dir/2013/40/oj/eng",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://eur-lex.europa.eu/EN/legal-content/summary/attacks-against-information-systems.html": {
@@ -146,8 +146,8 @@
       "final_url": "https://eur-lex.europa.eu/EN/legal-content/summary/attacks-against-information-systems.html",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng": {
@@ -157,8 +157,8 @@
       "final_url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://eur-lex.europa.eu/eli/reg/2024/2847/oj?locale=sv": {
@@ -168,8 +168,8 @@
       "final_url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj?locale=sv",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act": {
@@ -179,7 +179,7 @@
       "final_url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
       "content_hash": "a714208a5b491b08b055079e558ef07e0eb35fb295fa60543a70cb44429d4824",
       "content_length": 5145,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -190,7 +190,7 @@
       "final_url": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
       "content_hash": "96f0b27150c84e9aea7ab6d320aed348cb9adb46beee5a1bb5dec18070fa2abf",
       "content_length": 4374,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -201,8 +201,8 @@
       "final_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://eur-lex.europa.eu/EN/legal-content/summary/digital-operational-resilience-for-the-financial-sector.html": {
@@ -212,8 +212,8 @@
       "final_url": "https://eur-lex.europa.eu/EN/legal-content/summary/digital-operational-resilience-for-the-financial-sector.html",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/digital-operational-resilience-regulation_en": {
@@ -223,7 +223,7 @@
       "final_url": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/digital-operational-resilience-regulation_en",
       "content_hash": "9393333610867e620d63e8e71190e2315f910eba2edbed611e2bb0a80b41a499",
       "content_length": 7369,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -234,7 +234,7 @@
       "final_url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act",
       "content_hash": "1a7bb2cdfa1810c6f05be35c75b6c8ca06a148a42298aa4b0e3c7b8820452cd6",
       "content_length": 8297,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -245,8 +245,8 @@
       "final_url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
       "content_hash": "c7d4b36920c95caff45a193601b6f5fc2b775999248d819ecc2f7d90a0ef2455",
       "content_length": 7572,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng": {
@@ -256,8 +256,8 @@
       "final_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://www.imy.se/en/": {
@@ -267,8 +267,8 @@
       "final_url": "https://www.imy.se/en/",
       "content_hash": "630e5d0c111adaa42a552c17946735c1b7673c2309108507a6fcfdcfe6b948aa",
       "content_length": 5641,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://www.imy.se/en/organisations/data-protection/": {
@@ -278,8 +278,8 @@
       "final_url": "https://www.imy.se/en/organisations/data-protection/",
       "content_hash": "b3b553bad0e250777614111792efee3f9258a881a31c063dc2f94fda2fd78dbc",
       "content_length": 6890,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/": {
@@ -287,9 +287,9 @@
       "source_path": "data/imy_gdpr_security_measures.md",
       "url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/",
       "final_url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/",
-      "content_hash": "514eee3215687ecbf30e3a3b1b2d55bc35b3de96b50e008ca760eb9605f230ea",
-      "content_length": 30802,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "content_hash": "cfa0a02d754e199b05c074b397acd5db4443996e251cab8cdec797bca4c83ebd",
+      "content_length": 30850,
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Changed",
       "http_status": 200
     },
@@ -298,9 +298,9 @@
       "source_path": "data/gdpr_imy_edpb_security_guidance.md",
       "url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/detta-hander-da-en-verksamhet-anmalt-en-personuppgiftsincident/",
       "final_url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsincidenter/detta-hander-da-en-verksamhet-anmalt-en-personuppgiftsincident/",
-      "content_hash": "092b8522dd2a2b2508df9f70d90782995a472073fa07c0811d40ae9cbe7509db",
-      "content_length": 25857,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "content_hash": "ed09c83727722d6ca4f9613d7715c921fa6e8686161d7e09bd07a74dbc8bf498",
+      "content_length": 25905,
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Changed",
       "http_status": 200
     },
@@ -311,7 +311,7 @@
       "final_url": "https://www.edpb.europa.eu/documents/guideline/guidelines-012021-on-examples-regarding-personal-data-breach-notification_en",
       "content_hash": "6e83f9da00d01a732e66cbdb3fd4c51109e16591da7162c9382583ea90ca2493",
       "content_length": 3460,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -322,7 +322,7 @@
       "final_url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-42019-on-article-25-data-protection-by-design-and-by-default_en",
       "content_hash": "9a530ac5e1fc5ae113787ce3f5c03c2196ea3936cc79b9e477146395adc6bd44",
       "content_length": 3915,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -333,8 +333,8 @@
       "final_url": "https://www.imy.se/en/frequently-asked-questions/do-we-have-to-report-all-personal-data-breaches-to-imy/",
       "content_hash": "74f8fea9fb093eaf6e0590377d20a59811e594fbdd3cd01dd329b4e4656a8892",
       "content_length": 4383,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/informationssakerhet/sakerhetsatgarder/": {
@@ -342,9 +342,9 @@
       "source_path": "data/imy_gdpr_security_measures.md",
       "url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/informationssakerhet/sakerhetsatgarder/",
       "final_url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/informationssakerhet/sakerhetsatgarder/",
-      "content_hash": "c438c63666aa41683c86387466a6ebecc238216be7d885a2c8dc3e49353cc7d8",
-      "content_length": 29756,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "content_hash": "1b0d2199bb561022af93f556bba0b50845c7c075451018f3a16c79f2096597e1",
+      "content_length": 29804,
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Changed",
       "http_status": 200
     },
@@ -353,9 +353,9 @@
       "source_path": "data/imy_gdpr_security_measures.md",
       "url": "https://www.imy.se/vanliga-fragor-och-svar/vilka-sakerhetsatgarder-maste-vi-som-foretag-vidta/",
       "final_url": "https://www.imy.se/vanliga-fragor-och-svar/vilka-sakerhetsatgarder-maste-vi-som-foretag-vidta/",
-      "content_hash": "90d27dff095a21e7317038b14023d86d7bf5ffc207040be790cc55214c1ed722",
-      "content_length": 17015,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "content_hash": "94beff349b07afdefda2a476d0b0febbac38e51f2fd93a97386162a46fb02acf",
+      "content_length": 17014,
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Changed",
       "http_status": 200
     },
@@ -364,9 +364,9 @@
       "source_path": "data/imy_gdpr_security_measures.md",
       "url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/grundlaggande-principer/",
       "final_url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/grundlaggande-principer/",
-      "content_hash": "f06b6c2f00aa50c4e3d8f6a52eb91873a0a1c88528f40866732d2fc7d22dc483",
-      "content_length": 32504,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "content_hash": "768f94815d90fc6f9a3eee52bc06f8a4e3675475789b039dbdf31bc5521cfee5",
+      "content_length": 32552,
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Changed",
       "http_status": 200
     },
@@ -377,8 +377,8 @@
       "final_url": "https://www.imy.se/en/about-us/",
       "content_hash": "a6466990ce690731c65790c6136dba71a43f61bcff67e417e5d58d1fe28022d8",
       "content_length": 5351,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://www.imy.se/en/about-us/swedish-authority-for-privacy-protections-assignment/": {
@@ -388,8 +388,8 @@
       "final_url": "https://www.imy.se/en/about-us/swedish-authority-for-privacy-protections-assignment/",
       "content_hash": "ba5ba8f3689cc9f7382fa2808779bc6416e433496800883ad0d3fc13438b27a7",
       "content_length": 9136,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://www.mcf.se/sv/amnesomraden/informationssakerhet-och-cybersakerhet/krav-och-regler-inom-informationssakerhet-och-cybersakerhet/nis-direktivet/": {
@@ -399,7 +399,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/",
       "content_hash": "5803eb2afb6ca804067c2116be41c3a081f6dccb71094a0d4095b6b992ea765b",
       "content_length": 7213,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -410,7 +410,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/det-har-ar-cybersakerhetslagen/",
       "content_hash": "f073bfc99129a49ac5cf3cfefa3ac4cd996e7555198101303c0ef493866b6e1a",
       "content_length": 11372,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -419,9 +419,9 @@
       "source_path": "data/nis2_cybersecurity_law.md",
       "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/cybersakerhetslag-20251506_sfs-2025-1506/",
       "final_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/cybersakerhetslag-20251506_sfs-2025-1506/",
-      "content_hash": "648bb277b8f1a9f58cd04dc56e5541fc06df7f4248f1a73f76cf629e5d3c6ce2",
-      "content_length": 32001,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "content_hash": "a4b569c30be37421a53726266159b4c1421a06339ea27976d9ff014672b8a06e",
+      "content_length": 32229,
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Changed",
       "http_status": 200
     },
@@ -432,8 +432,8 @@
       "final_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     },
     "https://www.msb.se/sv/amnesomraden/informationssakerhet-cybersakerhet-och-sakra-kommunikationer/krav-och-regler-inom-informationssakerhet-och-cybersakerhet/nis-direktivet/det-har-ar-nis2-direktivet/": {
@@ -443,7 +443,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/det-har-ar-cybersakerhetslagen/",
       "content_hash": "f073bfc99129a49ac5cf3cfefa3ac4cd996e7555198101303c0ef493866b6e1a",
       "content_length": 11372,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -454,7 +454,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/tidsplan-for-inforandet-av-cybersakerhetslagen-i-sverige/",
       "content_hash": "67fab208a3e15d7542c651be64dc3b53df0da840675de8d92cae616889dac27c",
       "content_length": 9259,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -465,7 +465,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/fragor-och-svar-om-cybersakerhetslagen/",
       "content_hash": "33425da5aaf33fca195cb2746b55f6df494b5587d6465c03bfd068d2d148c9fa",
       "content_length": 37058,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -476,7 +476,7 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/omfattas-verksamheten-av-cybersakerhetslagen/",
       "content_hash": "886f3a75a0dee4e6f5ef8b38e87db1488e4e0549f2da4cefdf1e7a9bdcf7f7c9",
       "content_length": 17780,
-      "last_successful_check": "2026-12-21 17:34:26",
+      "last_successful_check": "2026-12-28 18:32:38",
       "last_status": "Unchanged",
       "http_status": 200
     },
@@ -487,8 +487,8 @@
       "final_url": "https://www.ncsc.se/sv/radgivning-och-stod/cybersakerhetslagen-nis2/att-anmala-en-verksamhet/",
       "content_hash": "483097d3eb18b22139b75a2890c563869bba7634e401391dd90615f3f8aaa570",
       "content_length": 11564,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 200
     },
     "https://eur-lex.europa.eu/eli/dir/2022/2555/oj": {
@@ -498,8 +498,8 @@
       "final_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content_length": 0,
-      "last_successful_check": "2026-12-21 17:34:26",
-      "last_status": "Changed",
+      "last_successful_check": "2026-12-28 18:32:38",
+      "last_status": "Unchanged",
       "http_status": 202
     }
   }
